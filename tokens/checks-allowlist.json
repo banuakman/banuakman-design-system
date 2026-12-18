@@ -29,12 +29,6 @@
     },
     {
       "rule": "raw-color",
-      "file": "public/styles.css",
-      "match": "#000 60%, transparent 100%",
-      "reason": "Alpha mask that fades the edges of the portrait. Only the mask's opacity is used; the color itself never shows."
-    },
-    {
-      "rule": "raw-color",
       "file": "public/home.css",
       "match": "#000 var(--edge) calc(100% - var(--edge))",
       "reason": "Alpha mask that keeps a soft riso border inside the home portrait's frame. Only the mask's opacity is used; the color itself never shows."
@@ -121,24 +115,6 @@
       "file": "public/styles.css",
       "match": ".card-line strong, .work-system-text strong { font-weight",
       "reason": "Emphasis: the last sentence of a work card's line, and the first of the design system row's line, set semibold."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".work-system-text h3 { font-size: var(--ba-font-size-body-reading)",
-      "reason": "The lead style one size step smaller on small screens, for the design system row title."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".about-text strong { font-weight",
-      "reason": "Emphasis: semibold inside reading text."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".row-text strong { font-weight",
-      "reason": "Emphasis: the medium-weight key phrase inside the text of a What I bring row."
     },
     {
       "rule": "hand-set-type",
