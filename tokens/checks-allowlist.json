@@ -1,0 +1,442 @@
+{
+  "$description": "Known exceptions to `npm run validate`. Every entry needs a rule, a file (a path, or a glob with * and **), an optional `match` (text that must appear on the reported line, or a list of such texts, any of which may appear) and a reason. An entry that no longer matches anything fails the check, so remove it when the exception goes away.",
+  "entries": [
+    {
+      "rule": "raw-color",
+      "file": "public/js/hero-mark.js",
+      "reason": "The 3D mark is drawn in WebGL by three.js, which takes colors as numbers, not CSS variables. The five cube colors match the brand primitives by hand."
+    },
+    {
+      "rule": "raw-color",
+      "file": "public/hero-mark/index.html",
+      "reason": "Standalone test page for the 3D mark. It does not load styles.css or tokens.css and is not linked from the site."
+    },
+    {
+      "rule": "font-size",
+      "file": "public/hero-mark/index.html",
+      "reason": "Standalone test page for the 3D mark. It does not load styles.css or tokens.css and is not linked from the site."
+    },
+    {
+      "rule": "line-height",
+      "file": "public/hero-mark/index.html",
+      "reason": "Standalone test page for the 3D mark. It does not load styles.css or tokens.css and is not linked from the site."
+    },
+    {
+      "rule": "raw-color",
+      "file": "public/styles.css",
+      "match": "#FFFFFF 0, #E2E3E6 22%, #8E9095 52%, #2C2D30 78%, #55575B 100%",
+      "reason": "Gradient stops that shade the voice-mode orb like a sphere. They are an illustration, not interface colors, and voice mode is off in v1."
+    },
+    {
+      "rule": "raw-color",
+      "file": "public/styles.css",
+      "match": "#000 60%, transparent 100%",
+      "reason": "Alpha mask that fades the edges of the portrait. Only the mask's opacity is used; the color itself never shows."
+    },
+    {
+      "rule": "raw-color",
+      "file": "public/home.css",
+      "match": "#000 var(--edge) calc(100% - var(--edge))",
+      "reason": "Alpha mask that keeps a soft riso border inside the home portrait's frame. Only the mask's opacity is used; the color itself never shows."
+    },
+    {
+      "rule": "raw-color",
+      "file": "src/layouts/Document.astro",
+      "match": "<meta name=\"theme-color\" content=\"#FFFFFF\">",
+      "reason": "The theme-color meta tag is read by the browser before any CSS loads, so it cannot use a CSS variable. Keep it equal to --ba-color-background-page."
+    },
+    {
+      "rule": "raw-color",
+      "file": "public/assets/**/*.svg",
+      "reason": "Exported brand artwork (the mark, favicon and share-image logo). Image files, not styles."
+    },
+    {
+      "rule": "font-size",
+      "file": "src/pages/system.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The design-system page sets each text-style sample in its own style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "line-height",
+      "file": "src/pages/system.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The design-system page sets each text-style sample in its own style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "letter-spacing",
+      "file": "src/pages/system.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The design-system page sets each text-style sample in its own style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".card-title { font-size: var(--ba-font-size-heading-small)",
+      "reason": "The card-title style one size step smaller on small screens."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".nav-links { font-size: var(--ba-font-size-label)",
+      "reason": "The control style one size step smaller on small screens."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".nav-brand span { font: var(--ba-font-weight-medium)",
+      "reason": "The site name beside the mark. One of a kind, so it has no text style."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".nav.is-scrolled .nav-brand span { font-size",
+      "reason": "The site name beside the mark, one size step smaller once the nav is scrolled. One of a kind, so it has no text style."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".cs .case-rail a { line-height",
+      "reason": "The control style with the body line height, because rail links on a case study wrap to two lines."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".dg-cards li {",
+      "reason": "The compact style with a tight line height, because the diagram's layout depends on it."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".dg-dots li {",
+      "reason": "The compact style with a tight line height, because the diagram's layout depends on it."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": ".meta-row { display: flex",
+      "reason": "Not space between content: the meta row is pulled left by one separator width (3ch of the mono face), so a separator that starts a row is clipped and rows never start with a dot."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".card-line strong, .work-system-text strong { font-weight",
+      "reason": "Emphasis: the last sentence of a work card's line, and the first of the design system row's line, set semibold."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".work-system-text h3 { font-size: var(--ba-font-size-body-reading)",
+      "reason": "The lead style one size step smaller on small screens, for the design system row title."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".about-text strong { font-weight",
+      "reason": "Emphasis: semibold inside reading text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".row-text strong { font-weight",
+      "reason": "Emphasis: the medium-weight key phrase inside the text of a What I bring row."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ":is(.case-sections, .cs-sections) .lead-in { font-weight",
+      "reason": "Emphasis: the semibold lead-in at the start of a case-study paragraph."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/case.css",
+      "match": ".cr-text strong { font-weight",
+      "reason": "Emphasis: the semibold lead-in at the start of a case-study paragraph (Dec 2026 layout)."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".case-note strong { font-weight",
+      "reason": "Emphasis: semibold inside the closing note."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".voice-close {",
+      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": "font: var(--ba-font-size-heading-small)/var(--ba-font-line-height-single) var(--ba-font-family-body)",
+      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (The zoom dialog's close button.)"
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": "color: var(--ba-color-overlay-content-primary); font: var(--ba-font-size-body-compact)",
+      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (The zoom dialog's arrows.)"
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": "li + li::before",
+      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (Arrows between diagram steps.)"
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".sys-box + .sys-box::before",
+      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (Arrows in the diagram on /system.)"
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".sys-arrow {",
+      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (Arrow in the diagram on /system.)"
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".sys-set summary::before",
+      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (The plus on a token set's disclosure.)"
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "src/components/case/diagrams/RequestToPlan.astro",
+      "match": "font-family:var(--ba-font-family-meta);fill",
+      "reason": "Braces in the request-to-plan sketch, drawn as SVG text. Glyphs, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".sys-family {",
+      "reason": "The typeface samples on /system: each typeface's name set large in that typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".is-display {",
+      "reason": "The typeface samples on /system: each typeface's name set large in that typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".is-body {",
+      "reason": "The typeface samples on /system: each typeface's name set large in that typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".is-meta {",
+      "reason": "The typeface samples on /system: each typeface's name set large in that typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".og-headline {",
+      "reason": "The headline on the share image, which has a fixed canvas and its own share-headline size token."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".og-label {",
+      "reason": "The uppercase mono label on the share image, which has a fixed canvas and its own share-meta size token."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".og-headline.is-long {",
+      "reason": "The longer headline on the case-study and /system share images, which has a fixed canvas and its own share-headline-long size token."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/hero-mark/index.html",
+      "reason": "Standalone test page for the 3D mark. It does not load styles.css or tokens.css and is not linked from the site."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "src/pages/system.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The design-system page sets each text-style sample in its own style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/hero-mark/index.html",
+      "reason": "Standalone test page for the 3D mark. It does not load styles.css or tokens.css and is not linked from the site."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": "var(--side)",
+      "reason": "The page gutter: layout-gutter-page or the safe-area inset, whichever is larger, centered in the content width. A layout token, not a space between pieces of content."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": [
+        "  padding-block: 26px;",
+        ".nav.is-scrolled { padding-block: 12px"
+      ],
+      "reason": "The nav's height, at rest and once scrolled. The two values are paired for the shrink and size the bar around the mark, not the space between pieces of content."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": [
+        ".nav.is-scrolled .nav-brand span {",
+        ".about-portrait {",
+        ".talk-p {",
+        ".case-glance {",
+        ".methods .dot {",
+        ".sys-brand .sys-name {"
+      ],
+      "reason": "Optical nudges of a few pixels that line something up by eye: the shrinking site name, the portrait against the heading, the Let's talk paragraph under its question, the glance list under the meta, a list dot on its first line, a brand name under its swatch."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": [
+        ".visually-hidden {",
+        ".talk-links {",
+        ".case-rail a {"
+      ],
+      "reason": "Negative margins that hide, hang or overlap rather than space: the visually hidden pattern, the contact list's first separator hung into the gutter, a rail link over the rail's border."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": ".footer {",
+      "reason": "The footer strip under Let's talk is a thin strip, not a band, so it takes neither band token."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": ".cs-sections .cs-pull { position",
+      "reason": "A pull-line's left padding holds its colored square (18px in, 10px wide) plus the gap to the text. The other three sides use the 16 scale step."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": [
+        ".zoom-scroll {",
+        ".zoom-arrow {",
+        ".zoom-hint {",
+        "dialog.zoom.is-gallery .zoom-gallery {",
+        ".zoom-step {",
+        ".zoom-caption { min-height"
+      ],
+      "reason": "Zoom dialog geometry: padding that clears the fixed close button, the arrows and the safe-area insets, and margins that center the 44px arrows. Sized to the controls, not spacing between content."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": ".wall-list {",
+      "reason": "The colophon's picture wall sets its gap in --gap (12px, 8px on phones) because the justified rows compute each picture's width from it."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": ".voice",
+      "reason": "Voice mode is off in v1 and keeps its own layout until it is designed again."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/styles.css",
+      "match": [
+        ".dg-",
+        ".sys-flow {",
+        ".sys-box {",
+        ".sys-pair {",
+        ".sys-inner {",
+        ".sys-checks {",
+        ".sys-dg {"
+      ],
+      "reason": "Diagram internals: the case-study diagrams and the diagram on /system are drawn to their own grid, and their layout depends on these values, like their line heights."
+    },
+    {
+      "rule": "unused-token",
+      "file": "public/tokens.css",
+      "match": [
+        "--ba-space-64",
+        "--ba-space-80",
+        "--ba-space-96"
+      ],
+      "reason": "Scale steps no rule on the site uses yet. The design-system page (/system/) draws the scale with them, but builds each variable name at build time from tokens.json (src/tokens-data.mjs), so the check cannot see the names in the source."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "src/components/ColophonBlock.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The colophon's design-system plate sets each type sample in its own text style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "font-size",
+      "file": "src/components/ColophonBlock.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The colophon's design-system plate sets each type sample in its own text style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "line-height",
+      "file": "src/components/ColophonBlock.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The colophon's design-system plate sets each type sample in its own text style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "letter-spacing",
+      "file": "src/components/ColophonBlock.astro",
+      "match": "const sample = (t) =>",
+      "reason": "The colophon's design-system plate sets each type sample in its own text style. The variable name is read from tokens.json at build time (src/tokens-data.mjs), so it is always a --ba-text-* style, but the check cannot see the name in the source."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".specimen-sample {",
+      "reason": "The typeface specimens in the colophon's Type block: a large Aa set in each typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".specimen-display {",
+      "reason": "The typeface specimens in the colophon's Type block: a large Aa set in each typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".specimen-body {",
+      "reason": "The typeface specimens in the colophon's Type block: a large Aa set in each typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".specimen-meta {",
+      "reason": "The typeface specimens in the colophon's Type block: a large Aa set in each typeface. A specimen, not text."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/styles.css",
+      "match": ".specimen-name { font-size:",
+      "reason": "The typeface names under the colophon's Type specimens step down from 22 to 17 on phones, so Barlow Condensed fits a third of the screen."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/home.css",
+      "match": "var(--side)",
+      "reason": "The page gutter on the one-page home: layout-gutter-page or the safe-area inset, whichever is larger, centered in the content width. A layout token, not a space between pieces of content (as in styles.css)."
+    },
+    {
+      "rule": "spacing",
+      "file": "public/home.css",
+      "match": ".home-mark {",
+      "reason": "The mark in the home page's left column hangs left by the share of its width before the b's stem (0.2557), so the stem lines up with the text under it. A hang, not a space."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/home.css",
+      "match": [
+        ".home-menu a[aria-current] {",
+        ".home-about-text strong {"
+      ],
+      "reason": "Emphasis: the current item in the home menu, and the semibold lead sentence inside the About me reading text."
+    }
+  ]
+}
