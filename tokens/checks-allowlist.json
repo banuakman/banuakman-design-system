@@ -410,9 +410,10 @@
       "file": "public/home.css",
       "match": [
         ".home-menu a[aria-current] {",
-        ".home-about-text strong {"
+        ".home-about-text strong {",
+        ".home-bring-phrase {"
       ],
-      "reason": "Emphasis: the current item in the home menu, and the semibold lead sentence inside the About me reading text."
+      "reason": "Emphasis: the current item in the home menu, the semibold lead sentence inside the About me reading text, and the medium-weight key phrase inside a What I bring sentence."
     }
   ]
 }

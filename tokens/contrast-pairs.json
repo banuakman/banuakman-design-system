@@ -17,6 +17,7 @@
     { "group": "Light pages", "fg": "--ba-color-content-tertiary", "bg": "--ba-color-background-subtle", "kind": "text", "where": "Next case link label and title line, clip placeholder text, diagram legend and axis labels, the label and repo line on the colophon's ui-clips card" },
     { "group": "Light pages", "fg": "--ba-color-content-secondary", "bg": "--ba-color-background-subtle", "kind": "text", "where": "Design-system page diagram: the note under Styles (15px), the tagline on the colophon's ui-clips card (15px)" },
     { "group": "Light pages", "fg": "--ba-color-border-focus", "bg": "--ba-color-background-page", "kind": "ui", "where": "Keyboard focus ring on light pages (ink)" },
+    { "group": "Light pages", "fg": "--ba-color-content-primary", "bg": { "over": ["--ba-color-marker-amber", "--ba-color-background-page"] }, "kind": "text", "where": "Key phrase on the marker stroke of the active What I bring item" },
     { "group": "Light pages", "fg": "--ba-color-indicator-card-hover", "bg": "--ba-color-background-page", "kind": "ui", "where": "Work card bar on pointer hover, against the white card" },
 
     { "group": "Dark sections (home and case-study band)", "fg": "--ba-color-inverse-content-primary", "bg": "--ba-color-inverse-background-page", "kind": "text", "where": "The About me heading and emphasis, Let's talk; case title, Selected work label, chapter titles and nav in the case-study band" },
@@ -68,6 +69,7 @@
     { "group": "Home left column", "fg": "--ba-color-indicator-nav-community", "bg": "--ba-color-background-page", "kind": "ui", "covered": "the current item's label also turns bold and its arrow is hidden, so the square is not the only sign of the current section (Banu, Dec 16 2026)", "where": "Current-section square: Community, light theme" },
     { "group": "Home left column", "fg": "--ba-color-indicator-nav-colophon", "bg": "--ba-color-background-page", "kind": "ui", "where": "Current-page square: Colophon, light theme" },
     { "group": "Home left column", "fg": "--ba-color-logo-letters", "bg": "--ba-color-background-page", "kind": "ui", "where": "The ba mark's letters, light theme" },
+    { "group": "Dark theme", "fg": "--ba-color-content-primary", "bg": { "over": ["--ba-color-marker-amber", "--ba-color-background-page"] }, "kind": "text", "theme": "dark", "where": "Key phrase on the marker stroke of the active What I bring item, dark theme" },
     { "group": "Dark theme", "fg": "--ba-color-content-primary", "bg": "--ba-color-background-page", "kind": "text", "theme": "dark", "where": "Headings, card headlines and emphasized text in the dark theme" },
     { "group": "Dark theme", "fg": "--ba-color-content-secondary", "bg": "--ba-color-background-page", "kind": "text", "theme": "dark", "where": "Supporting text in the dark theme" },
     { "group": "Dark theme", "fg": "--ba-color-content-tertiary", "bg": "--ba-color-background-page", "kind": "text", "theme": "dark", "where": "Labels, metadata and the year in the dark theme" },

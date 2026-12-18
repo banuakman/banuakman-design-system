@@ -113,7 +113,7 @@
   --ba-color-logo-letters: #101720;
 
   /* color-marker */
-  --ba-color-marker-amber: #FFC20E;
+  --ba-color-marker-amber: rgba(255, 194, 14, .6);
 
   /* color-brand */
   --ba-color-brand-cyan: #00AEEF;
@@ -294,4 +294,5 @@
   --ba-color-border-current: #FFFFFF;
   --ba-color-diagram-template-blank: rgba(0, 174, 239, .2);
   --ba-color-logo-letters: #FFFFFF;
+  --ba-color-marker-amber: rgba(255, 194, 14, .4);
 }
