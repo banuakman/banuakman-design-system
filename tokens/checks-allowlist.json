@@ -143,18 +143,6 @@
     {
       "rule": "hand-set-type",
       "file": "public/styles.css",
-      "match": "font: var(--ba-font-size-heading-small)/var(--ba-font-line-height-single) var(--ba-font-family-body)",
-      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (The zoom dialog's close button.)"
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": "color: var(--ba-color-overlay-content-primary); font: var(--ba-font-size-body-compact)",
-      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (The zoom dialog's arrows.)"
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
       "match": "li + li::before",
       "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies. (Arrows between diagram steps.)"
     },
