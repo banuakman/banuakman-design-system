@@ -89,7 +89,7 @@ metadata, `label` (0.08em) for short uppercase mono labels. Sans text keeps the 
 
 ## Text styles
 
-A size token does not say which typeface or weight goes with it. A text style does: `text.*` holds twenty-four styles
+A size token does not say which typeface or weight goes with it. A text style does: `text.*` holds twenty-five styles
 in the typography composite type of the Design Tokens format, each naming its `fontFamily`, `fontSize`, `fontWeight`, `lineHeight` and, where
 it has one, `letterSpacing`. A style that is set in capitals says so in `$extensions["com.banuakman.text-transform"]`
 (`"uppercase"`). This is the one place a token points at purpose tokens instead of primitives: each part must point at
@@ -125,6 +125,7 @@ it has them. `validate` fails a rule that applies a style but leaves out one of 
 | `control` | meta | meta | regular | control | meta | yes |
 | `meta` | meta | meta | regular | body | | |
 | `tag` | meta | meta | regular | control | | |
+| `link` | meta | meta | regular | control | | |
 | `home-claim` | display | heading-large | bold | title | display | |
 | `card-headline` | display | heading-medium | regular | title | | |
 | `talk-question` | display | body-reading | medium | heading | | |
@@ -134,7 +135,7 @@ it has them. `validate` fails a rule that applies a style but leaves out one of 
 | `case-pull` | display | heading-small | regular | heading | | |
 | `caption` | body | meta | regular | body | | |
 
-Small mono text is split by behavior: `meta` for lines that can wrap, `tag` for single-line pieces. A text style may
+Small mono text is split by behavior: `meta` for lines that can wrap, `tag` for single-line pieces, `link` for short link labels in normal case. A text style may
 step down one size on small screens, and each case is listed in the allowlist. Each style's
 "Use for" and "Don't use for" sentences are in `tokens.json` and on the design-system page.
 

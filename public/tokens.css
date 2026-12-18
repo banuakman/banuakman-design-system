@@ -190,6 +190,7 @@
   --ba-text-control-transform: uppercase;
   --ba-text-meta: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-body) var(--ba-font-family-meta);
   --ba-text-tag: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
+  --ba-text-link: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
   --ba-text-home-claim: var(--ba-font-weight-bold) var(--ba-font-size-heading-large)/var(--ba-font-line-height-title) var(--ba-font-family-display);
   --ba-text-home-claim-letter-spacing: var(--ba-font-letter-spacing-display);
   --ba-text-card-headline: var(--ba-font-weight-regular) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-title) var(--ba-font-family-display);
