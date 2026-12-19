@@ -15,50 +15,26 @@
   --ba-color-background-page: #FFFFFF;
   --ba-color-background-subtle: #F5F5F3;
   --ba-color-background-muted: #ECEBE8;
-  --ba-color-background-elevated: #FFFFFF;
-  --ba-color-background-facts: #F5F5F3;
   --ba-color-background-strong: #0B0B0B;
-  --ba-color-background-nav: rgba(255, 255, 255, .92);
-  --ba-color-background-nav-scrolled: rgba(255, 255, 255, .72);
-  --ba-color-background-glass: rgba(255, 255, 255, .88);
-  --ba-color-background-glow-1: rgba(0, 174, 239, .2);
-  --ba-color-background-glow-2: rgba(236, 0, 140, .15);
-  --ba-color-background-glow-3: rgba(255, 194, 14, .15);
-  --ba-color-background-placeholder-stripe-1: #F5F5F3;
-  --ba-color-background-placeholder-stripe-2: #ECEBE8;
 
   /* color-content */
   --ba-color-content-primary: #0B0B0B;
   --ba-color-content-secondary: #3A3A37;
   --ba-color-content-tertiary: #5A5A57;
   --ba-color-content-prose: #2A2A27;
-  --ba-color-content-inactive: #777772;
   --ba-color-content-on-strong: #FFFFFF;
 
   /* color-border */
   --ba-color-border-strong: #0B0B0B;
   --ba-color-border-subtle: #DADAD6;
-  --ba-color-border-glass: rgba(255, 255, 255, .92);
   --ba-color-border-focus: #0B0B0B;
   --ba-color-border-current: #0B0B0B;
 
   /* color-shadow */
   --ba-color-shadow-floating: rgba(0, 0, 0, .18);
-  --ba-color-shadow-card-near: rgba(0, 0, 0, .04);
-  --ba-color-shadow-card-far: rgba(0, 0, 0, .07);
 
   /* color-inverse */
   --ba-color-inverse-background-page: #0B0B0B;
-  --ba-color-inverse-background-raised: #141413;
-  --ba-color-inverse-background-placeholder-stripe-1: #141413;
-  --ba-color-inverse-background-placeholder-stripe-2: #1A1A19;
-  --ba-color-inverse-border-subtle: #3A3A37;
-  --ba-color-inverse-border-media: #5A5A57;
-  --ba-color-inverse-border-focus: #00AEEF;
-  --ba-color-inverse-border-control: rgba(255, 255, 255, .4);
-  --ba-color-inverse-border-link: rgba(255, 255, 255, .55);
-  --ba-color-inverse-border-link-hover: #FFFFFF;
-  --ba-color-inverse-border-divider: rgba(255, 255, 255, .25);
   --ba-color-inverse-content-primary: #FFFFFF;
   --ba-color-inverse-content-secondary: #DADAD6;
   --ba-color-inverse-content-tertiary: #B5B4AF;
@@ -71,7 +47,6 @@
   --ba-color-overlay-background-hint: rgba(11, 11, 11, .72);
   --ba-color-overlay-background-board: #FFFFFF;
   --ba-color-overlay-border-control: rgba(255, 255, 255, .55);
-  --ba-color-overlay-border-toggle: rgba(255, 255, 255, .4);
   --ba-color-overlay-border-close: rgba(255, 255, 255, .4);
   --ba-color-overlay-border-hint: rgba(255, 255, 255, .25);
   --ba-color-overlay-border-strong: #FFFFFF;
@@ -92,16 +67,7 @@
   --ba-color-diagram-change-marker: #ED1C24;
   --ba-color-diagram-chip-mid: #5A5A57;
 
-  /* color-voice */
-  --ba-color-voice-content-pending: #B5B4AF;
-  --ba-color-voice-titlebar-dot: #DADAD6;
-  --ba-color-voice-close-background: #ED1C24;
-  --ba-color-voice-highlight: #FFC20E;
-  --ba-color-voice-orb-ring-inner: rgba(0, 0, 0, .07);
-  --ba-color-voice-orb-ring-outer: rgba(0, 0, 0, .04);
-
   /* color-indicator */
-  --ba-color-indicator-card-hover: #0B0B0B;
   --ba-color-indicator-nav-rest: #777772;
   --ba-color-indicator-nav-work: #00AEEF;
   --ba-color-indicator-nav-about: #ED1C24;
@@ -142,7 +108,6 @@
   --ba-font-size-heading-medium: 26px;
   --ba-font-size-heading-large: 32px;
   --ba-font-size-display-small: clamp(36px, 4vw, 52px);
-  --ba-font-size-display-medium: clamp(36px, 5.2vw, 68px);
   --ba-font-size-display-large: clamp(52px, 5.5vw, 68px);
   --ba-font-size-share-headline: 52px;
   --ba-font-size-share-headline-long: 36px;
@@ -159,29 +124,16 @@
 
   /* font-letter-spacing */
   --ba-font-letter-spacing-display: -0.01em;
-  --ba-font-letter-spacing-caption: 0.02em;
   --ba-font-letter-spacing-meta: 0.06em;
   --ba-font-letter-spacing-label: 0.08em;
 
   /* text */
-  --ba-text-display-hero: var(--ba-font-weight-bold) var(--ba-font-size-display-large)/var(--ba-font-line-height-display) var(--ba-font-family-display);
-  --ba-text-display-hero-letter-spacing: var(--ba-font-letter-spacing-display);
-  --ba-text-page-title: var(--ba-font-weight-semibold) var(--ba-font-size-display-medium)/var(--ba-font-line-height-title) var(--ba-font-family-display);
+  --ba-text-page-title: var(--ba-font-weight-semibold) var(--ba-font-size-display-small)/var(--ba-font-line-height-title) var(--ba-font-family-display);
   --ba-text-page-title-letter-spacing: var(--ba-font-letter-spacing-display);
-  --ba-text-section-title: var(--ba-font-weight-semibold) var(--ba-font-size-display-small)/var(--ba-font-line-height-title) var(--ba-font-family-display);
-  --ba-text-section-title-letter-spacing: var(--ba-font-letter-spacing-display);
-  --ba-text-section-heading: var(--ba-font-weight-semibold) var(--ba-font-size-heading-large)/var(--ba-font-line-height-title) var(--ba-font-family-display);
   --ba-text-figure-heading: var(--ba-font-weight-semibold) var(--ba-font-size-heading-small)/var(--ba-font-line-height-heading) var(--ba-font-family-display);
-  --ba-text-greeting: var(--ba-font-weight-medium) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-heading) var(--ba-font-family-body);
-  --ba-text-card-title: var(--ba-font-weight-bold) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-heading) var(--ba-font-family-body);
-  --ba-text-section-name: var(--ba-font-weight-bold) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-heading) var(--ba-font-family-body);
-  --ba-text-lead: var(--ba-font-weight-medium) var(--ba-font-size-heading-small)/var(--ba-font-line-height-body) var(--ba-font-family-body);
   --ba-text-item-heading: var(--ba-font-weight-semibold) var(--ba-font-size-body-reading)/var(--ba-font-line-height-heading) var(--ba-font-family-body);
   --ba-text-reading: var(--ba-font-weight-regular) var(--ba-font-size-body-reading)/var(--ba-font-line-height-reading) var(--ba-font-family-body);
   --ba-text-compact: var(--ba-font-weight-regular) var(--ba-font-size-body-compact)/var(--ba-font-line-height-body) var(--ba-font-family-body);
-  --ba-text-section-label: var(--ba-font-weight-regular) var(--ba-font-size-body-compact)/var(--ba-font-line-height-single) var(--ba-font-family-meta);
-  --ba-text-section-label-letter-spacing: var(--ba-font-letter-spacing-label);
-  --ba-text-section-label-transform: uppercase;
   --ba-text-label: var(--ba-font-weight-regular) var(--ba-font-size-label)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
   --ba-text-label-letter-spacing: var(--ba-font-letter-spacing-label);
   --ba-text-label-transform: uppercase;
@@ -191,13 +143,12 @@
   --ba-text-meta: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-body) var(--ba-font-family-meta);
   --ba-text-tag: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
   --ba-text-link: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
-  --ba-text-home-claim: var(--ba-font-weight-bold) var(--ba-font-size-heading-large)/var(--ba-font-line-height-title) var(--ba-font-family-display);
-  --ba-text-home-claim-letter-spacing: var(--ba-font-letter-spacing-display);
-  --ba-text-card-headline: var(--ba-font-weight-regular) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-title) var(--ba-font-family-display);
+  --ba-text-section-title: var(--ba-font-weight-bold) var(--ba-font-size-heading-large)/var(--ba-font-line-height-title) var(--ba-font-family-display);
+  --ba-text-section-title-letter-spacing: var(--ba-font-letter-spacing-display);
+  --ba-text-headline: var(--ba-font-weight-regular) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-title) var(--ba-font-family-display);
   --ba-text-talk-question: var(--ba-font-weight-medium) var(--ba-font-size-body-reading)/var(--ba-font-line-height-heading) var(--ba-font-family-display);
   --ba-text-product-name: var(--ba-font-weight-semibold) var(--ba-font-size-body-compact)/var(--ba-font-line-height-heading) var(--ba-font-family-body);
   --ba-text-case-title: var(--ba-font-weight-medium) var(--ba-font-size-heading-large)/var(--ba-font-line-height-title) var(--ba-font-family-display);
-  --ba-text-case-section-title: var(--ba-font-weight-medium) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-title) var(--ba-font-family-display);
   --ba-text-case-pull: var(--ba-font-weight-regular) var(--ba-font-size-heading-small)/var(--ba-font-line-height-heading) var(--ba-font-family-display);
   --ba-text-caption: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-body) var(--ba-font-family-body);
 
@@ -220,17 +171,14 @@
   --ba-space-block: 48px;
   --ba-space-section: 96px;
   --ba-space-columns: 96px;
-  --ba-space-band: 64px;
   --ba-space-page-end: 96px;
   --ba-space-home-section: 144px;
 
   /* size */
   --ba-size-target: 44px;
-  --ba-size-indicator: 4px;
   --ba-size-hairline: 1px;
 
   /* layout-grid */
-  --ba-layout-grid-columns: 12;
   --ba-layout-grid-gutter: 24px;
 
   /* layout-gutter */
@@ -242,16 +190,8 @@
   /* layout-side */
   --ba-layout-side-width: 302px;
 
-  /* layout-content */
-  --ba-layout-content-width: 1280px;
-
   /* layout-case */
   --ba-layout-case-width: 880px;
-
-  /* layout-card-panel */
-  --ba-layout-card-panel-inset-side: 7%;
-  --ba-layout-card-panel-inset-top: 14%;
-  --ba-layout-card-panel-inset-start-wide: 22%;
 }
 @media (max-width: 1279px) {
   :root {
@@ -261,12 +201,10 @@
 @media (max-width: 767px) {
   :root {
     --ba-space-home-section: 96px;
-    --ba-layout-grid-columns: 1;
   }
 }
 @media (max-width: 900px) {
   :root {
-    --ba-layout-grid-columns: 8;
     --ba-layout-gutter-page: 32px;
   }
 }
@@ -288,7 +226,6 @@
   --ba-color-content-secondary: #DADAD6;
   --ba-color-content-tertiary: #B5B4AF;
   --ba-color-content-prose: #DADAD6;
-  --ba-color-content-inactive: #B5B4AF;
   --ba-color-border-strong: #FFFFFF;
   --ba-color-border-subtle: #3A3A37;
   --ba-color-border-focus: #00AEEF;

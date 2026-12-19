@@ -29,15 +29,14 @@
 | `text.reading` | `--ba-text-reading` |
 
 Surfaces with their own palette are their own sets, with the same `{property}-{variant}` inside:
-`color.inverse.*` (dark surfaces: the black home sections and the title band at the top of a case study),
-`color.overlay.*` (the zoom dialog and clip controls), `color.diagram.*`, `color.voice.*`.
+`color.inverse.*` (the dark boxes inside diagrams, which stay dark in both themes), `color.overlay.*` (the zoom
+dialog) and `color.diagram.*`.
 
 **Dark theme.** A color token can carry its dark value in `$extensions["com.banuakman.theme"]` (`{ "dark": primitive }`).
 The generator emits those under `:root[data-theme="dark"]`, so the theme switch only sets `data-theme` on `<html>`.
 `npm run check:contrast` checks a pair in the dark theme when it is marked `"theme": "dark"`. The dark page is Smoky
 Black (`primitive.color.soft-dark.smoky-black`, #101720), which is also the logo letters' color in the light theme
-(`color.logo.letters`). The `color.inverse.*` set stays for the old black sections and the case-study band until those
-pages are rebuilt.
+(`color.logo.letters`).
 
 **Menu squares.** `color.indicator.nav-*` mark the current section or page in the home's left column. They share the
 brand values, but they mark a state, so they are their own tokens; `nav-rest` is the gray square.
@@ -65,31 +64,31 @@ Four weights, as primitives in `primitive.font.weight` keyed by their CSS value:
 on the site uses a `--ba-font-weight-*` token or comes with a text style.
 
 - `regular` (400) for running text, card and interface text, and all mono text.
-- `medium` (500) for the hero greeting, the brand name in the nav and lead lines.
-- `semibold` (600) for titles and headings in the display typeface, small headings in Barlow, and emphasis in text.
-- `bold` (700) for the hero claim, the Let's talk sign-off and card titles.
+- `medium` (500) for the case study headline, "Let's talk." and the case links' headlines, and a key phrase in text.
+- `semibold` (600) for page titles, names in diagrams, small headings and product names in Barlow, and emphasis in text.
+- `bold` (700) for the claim in the left column and every section name.
 
 ## Line height and letter spacing
 
 Six line heights, unitless, as primitives in `primitive.font.line-height` (keyed by percent): 0.95, 1, 1.05, 1.2, 1.5,
 1.6. Every line height on the site uses a `--ba-font-line-height-*` token, including the one inside a `font:` shorthand.
 
-- `single` (1) for text that never wraps: buttons, nav links, single-line labels, numbers.
-- `display` (0.95) for the two largest display lines: the home hero claim and the Let's talk sign-off.
-- `title` (1.05) for page titles and section headings in the display typeface.
-- `heading` (1.2) for small headings, card titles and pull-lines.
-- `control` (1.2, the same primitive as `heading`) for single-line interface text: nav and footer links, buttons,
-  pills, labels, counts and legend lines.
-- `body` (1.5) for interface and card text, captions and labels that wrap, and lead lines at 22px.
+- `single` (1) for text that never wraps: buttons, single-line labels, numbers.
+- `display` (0.95) for the large type specimens on the colophon.
+- `title` (1.05) for page titles, section names and headlines in the display typeface.
+- `heading` (1.2) for small headings, product names and pull lines.
+- `control` (1.2, the same primitive as `heading`) for single-line interface text: links, buttons, pills, labels,
+  counts and legend lines.
+- `body` (1.5) for compact text, captions and labels that wrap.
 - `reading` (1.6) for all reading text at 17px and the page default.
 
-Four letter spacings, in em, as primitives in `primitive.font.letter-spacing` (keyed by hundredths of an em): `display`
-(-0.01em) for large display headings, `caption` (0.02em) for mono captions, `meta` (0.06em) for nav links, buttons and
-metadata, `label` (0.08em) for short uppercase mono labels. Sans text keeps the typeface's own spacing.
+Three letter spacings, in em, as primitives in `primitive.font.letter-spacing` (keyed by hundredths of an em): `display`
+(-0.01em) for large display headings, `meta` (0.06em) for uppercase mono buttons and links, `label` (0.08em) for short
+uppercase mono labels. Sans text keeps the typeface's own spacing.
 
 ## Text styles
 
-A size token does not say which typeface or weight goes with it. A text style does: `text.*` holds twenty-five styles
+A size token does not say which typeface or weight goes with it. A text style does: `text.*` holds seventeen styles
 in the typography composite type of the Design Tokens format, each naming its `fontFamily`, `fontSize`, `fontWeight`, `lineHeight` and, where
 it has one, `letterSpacing`. A style that is set in capitals says so in `$extensions["com.banuakman.text-transform"]`
 (`"uppercase"`). This is the one place a token points at purpose tokens instead of primitives: each part must point at
@@ -109,31 +108,23 @@ it has them. `validate` fails a rule that applies a style but leaves out one of 
 
 | Style | Typeface | Size | Weight | Line height | Letter spacing | Caps |
 | --- | --- | --- | --- | --- | --- | --- |
-| `display-hero` | display | display-large | bold | display | display | |
-| `page-title` | display | display-medium | semibold | title | display | |
-| `section-title` | display | display-small | semibold | title | display | |
-| `section-heading` | display | heading-large | semibold | title | | |
-| `figure-heading` | display | heading-small | semibold | heading | | |
-| `greeting` | body | heading-medium | medium | heading | | |
-| `card-title` | body | heading-medium | bold | heading | | |
-| `lead` | body | heading-small | medium | body | | |
-| `item-heading` | body | body-reading | semibold | heading | | |
-| `reading` | body | body-reading | regular | reading | | |
-| `compact` | body | body-compact | regular | body | | |
-| `section-label` | meta | body-compact | regular | single | label | yes |
+| `page-title` | display | display-small | semibold | title | display |  |
+| `section-title` | display | heading-large | bold | title | display |  |
+| `case-title` | display | heading-large | medium | title |  |  |
+| `headline` | display | heading-medium | regular | title |  |  |
+| `figure-heading` | display | heading-small | semibold | heading |  |  |
+| `case-pull` | display | heading-small | regular | heading |  |  |
+| `talk-question` | display | body-reading | medium | heading |  |  |
+| `item-heading` | body | body-reading | semibold | heading |  |  |
+| `reading` | body | body-reading | regular | reading |  |  |
+| `product-name` | body | body-compact | semibold | heading |  |  |
+| `compact` | body | body-compact | regular | body |  |  |
+| `caption` | body | meta | regular | body |  |  |
 | `label` | meta | label | regular | control | label | yes |
 | `control` | meta | meta | regular | control | meta | yes |
-| `meta` | meta | meta | regular | body | | |
-| `tag` | meta | meta | regular | control | | |
-| `link` | meta | meta | regular | control | | |
-| `home-claim` | display | heading-large | bold | title | display | |
-| `card-headline` | display | heading-medium | regular | title | | |
-| `talk-question` | display | body-reading | medium | heading | | |
-| `product-name` | body | body-compact | semibold | heading | | |
-| `case-title` | display | heading-large | medium | title | | |
-| `case-section-title` | display | heading-medium | medium | title | | |
-| `case-pull` | display | heading-small | regular | heading | | |
-| `caption` | body | meta | regular | body | | |
+| `meta` | meta | meta | regular | body |  |  |
+| `tag` | meta | meta | regular | control |  |  |
+| `link` | meta | meta | regular | control |  |  |
 
 Small mono text is split by behavior: `meta` for lines that can wrap, `tag` for single-line pieces, `link` for short link labels in normal case. A text style may
 step down one size on small screens, and each case is listed in the allowlist. Each style's
@@ -152,7 +143,7 @@ The scale is eleven steps, as primitives in `primitive.space`: 4, 8, 12, 16, 24,
 reading line (`0.5lh`) and its fallback (`0.8em`).
 
 **Scale steps** (`space.4` … `space.96`, emitted as `--ba-space-4` … `--ba-space-96`) are for space inside a thing:
-padding in pills, buttons, boxes, cards and the case-study title band and facts strip, and gaps inside a component.
+padding in pills, buttons, boxes and cards, and gaps inside a component.
 They are ordinary semantic tokens whose names are their values, each pointing at its primitive, so the generator
 needs nothing special.
 
@@ -165,9 +156,8 @@ needs nothing special.
 | `space.group` | 24 | A group, and a heading and what it introduces |
 | `space.paragraph` | 0.5lh | Between paragraphs of reading text (13.6px at 17px) |
 | `space.block` | 48 | Between blocks |
-| `space.section` | 96 | Between sections with headings, and the bottom of a band |
+| `space.section` | 96 | Between sections with headings |
 | `space.columns` | 96 (64 below 1280px) | The gutter between two columns side by side |
-| `space.band` | 64 | The top of a band inside a page |
 | `space.page-end` | 96 | The bottom of the last content on a page, before Let's talk; nowhere else |
 | `space.home-section` | 144 (96 on phones) | Between the sections of the one-page home and after the last one |
 
@@ -185,7 +175,7 @@ by value, and a scale step only for space inside a thing.
   (24 to 16 at 760px), and the /system sections (section 96 to block 48 in a narrow container). Each is marked
   `step-down` in `styles.css`.
 - **Tap targets.** `size.target` (44px) is the minimum height of buttons and controls people tap: buttons, the clip play
-  buttons, Enlarge, rail links and the /system disclosure rows. It is a size, not a space.
+  buttons, menu rows, Enlarge, the theme switch and the /system disclosure rows. It is a size, not a space.
 - **Hairline.** `size.hairline` (1px) is the thickness of thin rules such as underlines. It is a size, not a space.
 
 ## Motion
@@ -195,14 +185,12 @@ Three tokens, for quick state changes on hover and focus: `motion.duration.fast`
 They point at `primitive.motion.duration.150`, `primitive.motion.easing.ease` and `primitive.dimension.4`. Anything that
 moves stays still under `prefers-reduced-motion: reduce`. A fourth, `motion.duration.moderate` (250ms, pointing at
 `primitive.motion.duration.250`), is for motion that grows, opens or moves across part of the screen; it uses
-`motion.easing.standard` too. The key-phrase marker in What I bring sweeps in with them. The nav shrink, the zoom dialog and the voice pulse still use
+`motion.easing.standard` too. The key-phrase marker in What I bring sweeps in with them. The zoom dialog still uses
 their own timings, and `validate` does not check timing values yet.
 
 ## Layout
 
 - `layout.gutter.page` (56px, narrower on small screens): the space between the screen edge and content.
-- `layout.content.width` (1280px): the widest the content box gets. The one-page home does not use it: it runs the
-  full width of the window.
 - `layout.side.width` (302px): the home page's left column from 1024px up; the cards and sections take the rest.
 - `layout.case.width` (880px): the widest a case study's column gets (headline, facts, figures, clips); reading text inside stays at `layout.measure.reading`.
 - `layout.measure.reading` (560px): the width of reading text and callouts in the text flow, about 72 to 75
@@ -226,7 +214,7 @@ Both run on every pull request (`.github/workflows/checks.yml`), after `npm run 
     declaration, or a `font` shorthand that is not `var(--ba-text-…)` (`hand-set-type`; keywords such as `inherit`
     are allowed). The agreed exceptions, such as icon glyphs, emphasis and the share image, are in the allowlist;
   - a gap, margin or padding is not made of a named space or a scale step, `0` and `auto` (`spacing`; a `calc()` of
-    space tokens is allowed). The agreed exceptions, such as the nav height, optical nudges, the zoom dialog and diagram
+    space tokens is allowed). The agreed exceptions, such as optical nudges, the zoom dialog and diagram
     internals, are in the allowlist;
   - a semantic token lacks "Use for:" and "Don't use for:", or does not point at a primitive; or a text style's part
     does not point at a `font.*` purpose token of its kind;

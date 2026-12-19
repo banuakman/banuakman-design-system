@@ -23,12 +23,6 @@
     },
     {
       "rule": "raw-color",
-      "file": "public/styles.css",
-      "match": "#FFFFFF 0, #E2E3E6 22%, #8E9095 52%, #2C2D30 78%, #55575B 100%",
-      "reason": "Gradient stops that shade the voice-mode orb like a sphere. They are an illustration, not interface colors, and voice mode is off in v1."
-    },
-    {
-      "rule": "raw-color",
       "file": "public/home.css",
       "match": "#000 var(--edge) calc(100% - var(--edge))",
       "reason": "Alpha mask that keeps a soft riso border inside the home portrait's frame. Only the mask's opacity is used; the color itself never shows."
@@ -65,36 +59,6 @@
     {
       "rule": "hand-set-type",
       "file": "public/styles.css",
-      "match": ".card-title { font-size: var(--ba-font-size-heading-small)",
-      "reason": "The card-title style one size step smaller on small screens."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".nav-links { font-size: var(--ba-font-size-label)",
-      "reason": "The control style one size step smaller on small screens."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".nav-brand span { font: var(--ba-font-weight-medium)",
-      "reason": "The site name beside the mark. One of a kind, so it has no text style."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".nav.is-scrolled .nav-brand span { font-size",
-      "reason": "The site name beside the mark, one size step smaller once the nav is scrolled. One of a kind, so it has no text style."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".cs .case-rail a { line-height",
-      "reason": "The control style with the body line height, because rail links on a case study wrap to two lines."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
       "match": ".dg-cards li {",
       "reason": "The compact style with a tight line height, because the diagram's layout depends on it."
     },
@@ -105,40 +69,10 @@
       "reason": "The compact style with a tight line height, because the diagram's layout depends on it."
     },
     {
-      "rule": "spacing",
-      "file": "public/styles.css",
-      "match": ".meta-row { display: flex",
-      "reason": "Not space between content: the meta row is pulled left by one separator width (3ch of the mono face), so a separator that starts a row is clipped and rows never start with a dot."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".card-line strong, .work-system-text strong { font-weight",
-      "reason": "Emphasis: the last sentence of a work card's line, and the first of the design system row's line, set semibold."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ":is(.case-sections, .cs-sections) .lead-in { font-weight",
-      "reason": "Emphasis: the semibold lead-in at the start of a case-study paragraph."
-    },
-    {
       "rule": "hand-set-type",
       "file": "public/case.css",
       "match": ".cr-text strong { font-weight",
       "reason": "Emphasis: the semibold lead-in at the start of a case-study paragraph (Dec 2026 layout)."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".case-note strong { font-weight",
-      "reason": "Emphasis: semibold inside the closing note."
-    },
-    {
-      "rule": "hand-set-type",
-      "file": "public/styles.css",
-      "match": ".voice-close {",
-      "reason": "An icon glyph drawn with a text character (an arrow, a plus or a close mark), sized to its control or diagram rather than read as text, so no text style applies."
     },
     {
       "rule": "hand-set-type",
@@ -231,21 +165,6 @@
     {
       "rule": "spacing",
       "file": "public/styles.css",
-      "match": "var(--side)",
-      "reason": "The page gutter: layout-gutter-page or the safe-area inset, whichever is larger, centered in the content width. A layout token, not a space between pieces of content."
-    },
-    {
-      "rule": "spacing",
-      "file": "public/styles.css",
-      "match": [
-        "  padding-block: 26px;",
-        ".nav.is-scrolled { padding-block: 12px"
-      ],
-      "reason": "The nav's height, at rest and once scrolled. The two values are paired for the shrink and size the bar around the mark, not the space between pieces of content."
-    },
-    {
-      "rule": "spacing",
-      "file": "public/styles.css",
       "match": [
         ".nav.is-scrolled .nav-brand span {",
         ".about-portrait {",
@@ -269,18 +188,6 @@
     {
       "rule": "spacing",
       "file": "public/styles.css",
-      "match": ".footer {",
-      "reason": "The footer strip under Let's talk is a thin strip, not a band, so it takes neither band token."
-    },
-    {
-      "rule": "spacing",
-      "file": "public/styles.css",
-      "match": ".cs-sections .cs-pull { position",
-      "reason": "A pull-line's left padding holds its colored square (18px in, 10px wide) plus the gap to the text. The other three sides use the 16 scale step."
-    },
-    {
-      "rule": "spacing",
-      "file": "public/styles.css",
       "match": [
         ".zoom-scroll {",
         ".zoom-arrow {",
@@ -296,12 +203,6 @@
       "file": "public/styles.css",
       "match": ".wall-list {",
       "reason": "The colophon's picture wall sets its gap in --gap (12px, 8px on phones) because the justified rows compute each picture's width from it."
-    },
-    {
-      "rule": "spacing",
-      "file": "public/styles.css",
-      "match": ".voice",
-      "reason": "Voice mode is off in v1 and keeps its own layout until it is designed again."
     },
     {
       "rule": "spacing",
