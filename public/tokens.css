@@ -100,8 +100,8 @@
   --ba-font-weight-bold: 700;
 
   /* font-size */
-  --ba-font-size-label: 11px;
-  --ba-font-size-meta: 12px;
+  --ba-font-size-meta: 11px;
+  --ba-font-size-caption: 11px;
   --ba-font-size-body-compact: 15px;
   --ba-font-size-body-reading: 17px;
   --ba-font-size-heading-small: 22px;
@@ -134,15 +134,10 @@
   --ba-text-item-heading: var(--ba-font-weight-semibold) var(--ba-font-size-body-reading)/var(--ba-font-line-height-heading) var(--ba-font-family-body);
   --ba-text-reading: var(--ba-font-weight-regular) var(--ba-font-size-body-reading)/var(--ba-font-line-height-reading) var(--ba-font-family-body);
   --ba-text-compact: var(--ba-font-weight-regular) var(--ba-font-size-body-compact)/var(--ba-font-line-height-body) var(--ba-font-family-body);
-  --ba-text-label: var(--ba-font-weight-regular) var(--ba-font-size-label)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
+  --ba-text-label: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
   --ba-text-label-letter-spacing: var(--ba-font-letter-spacing-label);
   --ba-text-label-transform: uppercase;
-  --ba-text-control: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
-  --ba-text-control-letter-spacing: var(--ba-font-letter-spacing-meta);
-  --ba-text-control-transform: uppercase;
   --ba-text-meta: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-body) var(--ba-font-family-meta);
-  --ba-text-tag: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
-  --ba-text-link: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
   --ba-text-section-title: var(--ba-font-weight-bold) var(--ba-font-size-heading-large)/var(--ba-font-line-height-title) var(--ba-font-family-display);
   --ba-text-section-title-letter-spacing: var(--ba-font-letter-spacing-display);
   --ba-text-headline: var(--ba-font-weight-regular) var(--ba-font-size-heading-medium)/var(--ba-font-line-height-title) var(--ba-font-family-display);
@@ -150,7 +145,7 @@
   --ba-text-product-name: var(--ba-font-weight-semibold) var(--ba-font-size-body-compact)/var(--ba-font-line-height-heading) var(--ba-font-family-body);
   --ba-text-case-title: var(--ba-font-weight-medium) var(--ba-font-size-heading-large)/var(--ba-font-line-height-title) var(--ba-font-family-display);
   --ba-text-case-pull: var(--ba-font-weight-regular) var(--ba-font-size-heading-small)/var(--ba-font-line-height-heading) var(--ba-font-family-display);
-  --ba-text-caption: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-body) var(--ba-font-family-body);
+  --ba-text-caption: var(--ba-font-weight-regular) var(--ba-font-size-caption)/var(--ba-font-line-height-body) var(--ba-font-family-body);
 
   /* space */
   --ba-space-4: 4px;

@@ -46,10 +46,11 @@ a value, such as the focus ring, gets its own token.
 
 ## Type scale
 
-Ten sizes, as primitives in `primitive.font.size`: 11, 12, 15, 17, 22, 26, 32, 36, 52, 68px.
+Nine sizes, as primitives in `primitive.font.size`: 11, 15, 17, 22, 26, 32, 36, 52, 68px.
 Every font size on the site uses a `--ba-font-size-*` token; no raw px font sizes in the stylesheet or components.
 
-- Mono: `label` (11) for short uppercase labels, `meta` (12) for all other mono text.
+- Mono: `meta` (11) for all mono text, uppercase or not.
+- Captions: `caption` (11, the same primitive as `meta`) for Barlow captions and notes.
 - Body: `body-compact` (15) for interface and card text, `body-reading` (17) for reading text and the page default.
 - Headings: `heading-small` (22), `heading-medium` (26), `heading-large` (32).
 - Display sizes scale with the viewport between two steps of the scale, through
@@ -83,12 +84,12 @@ Six line heights, unitless, as primitives in `primitive.font.line-height` (keyed
 - `reading` (1.6) for all reading text at 17px and the page default.
 
 Three letter spacings, in em, as primitives in `primitive.font.letter-spacing` (keyed by hundredths of an em): `display`
-(-0.01em) for large display headings, `meta` (0.06em) for uppercase mono buttons and links, `label` (0.08em) for short
-uppercase mono labels. Sans text keeps the typeface's own spacing.
+(-0.01em) for large display headings, `meta` (0.06em) for the uppercase label on the share images, `label` (0.08em) for
+uppercase mono text on the page. Sans text keeps the typeface's own spacing.
 
 ## Text styles
 
-A size token does not say which typeface or weight goes with it. A text style does: `text.*` holds seventeen styles
+A size token does not say which typeface or weight goes with it. A text style does: `text.*` holds fourteen styles
 in the typography composite type of the Design Tokens format, each naming its `fontFamily`, `fontSize`, `fontWeight`, `lineHeight` and, where
 it has one, `letterSpacing`. A style that is set in capitals says so in `$extensions["com.banuakman.text-transform"]`
 (`"uppercase"`). This is the one place a token points at purpose tokens instead of primitives: each part must point at
@@ -98,7 +99,7 @@ generator and `validate` fail otherwise.
 The generator emits each style as a `font` shorthand value, with companions where the style has them:
 
 ```css
---ba-text-label: var(--ba-font-weight-regular) var(--ba-font-size-label)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
+--ba-text-label: var(--ba-font-weight-regular) var(--ba-font-size-meta)/var(--ba-font-line-height-control) var(--ba-font-family-meta);
 --ba-text-label-letter-spacing: var(--ba-font-letter-spacing-label);
 --ba-text-label-transform: uppercase;
 ```
@@ -119,14 +120,11 @@ it has them. `validate` fails a rule that applies a style but leaves out one of 
 | `reading` | body | body-reading | regular | reading |  |  |
 | `product-name` | body | body-compact | semibold | heading |  |  |
 | `compact` | body | body-compact | regular | body |  |  |
-| `caption` | body | meta | regular | body |  |  |
-| `label` | meta | label | regular | control | label | yes |
-| `control` | meta | meta | regular | control | meta | yes |
+| `caption` | body | caption | regular | body |  |  |
+| `label` | meta | meta | regular | control | label | yes |
 | `meta` | meta | meta | regular | body |  |  |
-| `tag` | meta | meta | regular | control |  |  |
-| `link` | meta | meta | regular | control |  |  |
 
-Small mono text is split by behavior: `meta` for lines that can wrap, `tag` for single-line pieces, `link` for short link labels in normal case. A text style may
+Mono text has two styles, both 11px: `label` for anything uppercase, `meta` for everything in normal case. A text style may
 step down one size on small screens, and each case is listed in the allowlist. Each style's
 "Use for" and "Don't use for" sentences are in `tokens.json` and on the design-system page.
 
