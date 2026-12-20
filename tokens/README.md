@@ -83,9 +83,8 @@ Six line heights, unitless, as primitives in `primitive.font.line-height` (keyed
 - `body` (1.5) for compact text, captions and labels that wrap.
 - `reading` (1.6) for all reading text at 17px and the page default.
 
-Three letter spacings, in em, as primitives in `primitive.font.letter-spacing` (keyed by hundredths of an em): `display`
-(-0.01em) for large display headings, `meta` (0.06em) for the uppercase label on the share images, `label` (0.08em) for
-uppercase mono text on the page. Sans text keeps the typeface's own spacing.
+Two letter spacings, in em, as primitives in `primitive.font.letter-spacing` (keyed by hundredths of an em): `display`
+(-0.01em) for large display headings, `label` (0.08em) for all uppercase mono text, on the page and on the share images. Sans text keeps the typeface's own spacing.
 
 ## Text styles
 
@@ -175,6 +174,10 @@ by value, and a scale step only for space inside a thing.
 - **Tap targets.** `size.target` (44px) is the minimum height of buttons and controls people tap: buttons, the clip play
   buttons, menu rows, Enlarge, the theme switch and the /system disclosure rows. It is a size, not a space.
 - **Hairline.** `size.hairline` (1px) is the thickness of thin rules such as underlines. It is a size, not a space.
+- **Icons.** `size.icon` (24px) is the width and height of line icons beside text, such as the What I bring icons.
+- **Corners.** `radius.small` (2px) rounds product screens and clips in case studies and the small tag on a work card;
+  `radius.picture` (4px) rounds pictures: work card frames, the riso frames around case study screens, the portrait and
+  the Community pictures. Circles keep `50%`.
 
 ## Motion
 

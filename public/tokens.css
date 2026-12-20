@@ -43,12 +43,8 @@
   --ba-color-overlay-background-page: rgba(11, 11, 11, .96);
   --ba-color-overlay-background-control: rgba(11, 11, 11, .72);
   --ba-color-overlay-background-control-hover: rgba(11, 11, 11, .92);
-  --ba-color-overlay-background-close: rgba(11, 11, 11, .6);
-  --ba-color-overlay-background-hint: rgba(11, 11, 11, .72);
   --ba-color-overlay-background-board: #FFFFFF;
   --ba-color-overlay-border-control: rgba(255, 255, 255, .55);
-  --ba-color-overlay-border-close: rgba(255, 255, 255, .4);
-  --ba-color-overlay-border-hint: rgba(255, 255, 255, .25);
   --ba-color-overlay-border-strong: #FFFFFF;
   --ba-color-overlay-content-primary: #FFFFFF;
   --ba-color-overlay-track: rgba(255, 255, 255, .14);
@@ -124,7 +120,6 @@
 
   /* font-letter-spacing */
   --ba-font-letter-spacing-display: -0.01em;
-  --ba-font-letter-spacing-meta: 0.06em;
   --ba-font-letter-spacing-label: 0.08em;
 
   /* text */
@@ -171,7 +166,12 @@
 
   /* size */
   --ba-size-target: 44px;
+  --ba-size-icon: 24px;
   --ba-size-hairline: 1px;
+
+  /* radius */
+  --ba-radius-small: 2px;
+  --ba-radius-picture: 4px;
 
   /* layout-grid */
   --ba-layout-grid-gutter: 24px;
