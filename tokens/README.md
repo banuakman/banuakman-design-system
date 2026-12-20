@@ -175,9 +175,8 @@ by value, and a scale step only for space inside a thing.
   buttons, menu rows, Enlarge, the theme switch and the /system disclosure rows. It is a size, not a space.
 - **Hairline.** `size.hairline` (1px) is the thickness of thin rules such as underlines. It is a size, not a space.
 - **Icons.** `size.icon` (24px) is the width and height of line icons beside text, such as the What I bring icons.
-- **Corners.** `radius.small` (2px) rounds product screens and clips in case studies and the small tag on a work card;
-  `radius.picture` (4px) rounds pictures: work card frames, the riso frames around case study screens, the portrait and
-  the Community pictures. Circles keep `50%`.
+- **Corners.** One radius, `radius.corner` (4px), rounds pictures, product screens, clips and the small tag on a work
+  card. Buttons and controls stay square. Circles keep `50%`.
 
 ## Motion
 

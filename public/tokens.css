@@ -170,8 +170,7 @@
   --ba-size-hairline: 1px;
 
   /* radius */
-  --ba-radius-small: 2px;
-  --ba-radius-picture: 4px;
+  --ba-radius-corner: 4px;
 
   /* layout-grid */
   --ba-layout-grid-gutter: 24px;
