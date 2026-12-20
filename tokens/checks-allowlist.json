@@ -303,6 +303,11 @@
         ".home-bring-phrase {"
       ],
       "reason": "Emphasis: the current item in the home menu, the semibold lead sentence inside the About me reading text, and the medium-weight key phrase inside a What I bring sentence."
+    },
+    {
+      "rule": "hand-set-type",
+      "file": "public/fonts.css",
+      "reason": "The @font-face rules that load the three typefaces from the site: font-family and font-weight there name each font file, they don't set any text. The text styles still choose the type."
     }
   ]
 }
