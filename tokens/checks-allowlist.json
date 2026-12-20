@@ -290,6 +290,12 @@
     },
     {
       "rule": "spacing",
+      "file": "public/case.css",
+      "match": "var(--side)",
+      "reason": "The case study phone bar and its menu panel span the screen's full width: the bar steps out by the home page gutter (--side, home.css) and puts the same gutter back inside, so its content lines up with the page. A layout token, not a space between pieces of content."
+    },
+    {
+      "rule": "spacing",
       "file": "public/home.css",
       "match": ".home-mark {",
       "reason": "The mark in the home page's left column hangs left by the share of its width before the b's stem (0.2557), so the stem lines up with the text under it. A hang, not a space."
